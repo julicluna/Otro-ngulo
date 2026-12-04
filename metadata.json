@@ -1,0 +1,8 @@
+{
+  "name": "Otro Ángulo · Fotografía e imagen en Lanús",
+  "description": "Servicio de fotografía real e imagen visual para comercios y oficios de barrio en Lanús y zona sur, por Julieta Luna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
